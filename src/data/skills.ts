@@ -94,17 +94,4 @@ export const skillCategories: SkillCategory[] = [
       { name: "CI/CD & Git Workflows" },
     ],
   },
-  {
-    id: "tools",
-    title: "Engineering Tools",
-    description: "Productivity, version control, and testing workflows.",
-    iconName: "Wrench",
-    skills: [
-      { name: "Git & GitHub", highlight: true },
-      { name: "VS Code" },
-      { name: "Postman" },
-      { name: "npm / Node Tooling" },
-      { name: "Vitest & Testing" },
-    ],
-  },
 ];

@@ -3,12 +3,12 @@ import { Project } from "@/types/project";
 /**
  * Verified Portfolio Projects for Dhilip M
  * Strictly adheres to verified projects list:
- * 1. YS Innovation
- * 2. Hyoka and Pickpair
+ * 1. Sri Kaliyammal
+ * 2. HireZ
  * 3. LoomsNWeaves
  * 4. Pattupadai
- * 5. Sri Kaliyammal
- * 6. HireZ
+ * 5. YS Innovation
+ * 6. Hyoka and Pickpair
  */
 
 export const projects: Project[] = [
@@ -16,6 +16,8 @@ export const projects: Project[] = [
     id: "sri-kaliyammal",
     name: "Sri Kaliyammal",
     category: "Full-Stack Web",
+    appQuestion:
+      "Need a fast Next.js web app backed by secure PostgreSQL & AWS cloud infrastructure?",
     summary:
       "A full-stack web application developed using Next.js with PostgreSQL data storage and AWS cloud infrastructure.",
     problem:
@@ -32,6 +34,8 @@ export const projects: Project[] = [
     id: "hirez",
     name: "HireZ",
     category: "Mobile & Cross-Platform",
+    appQuestion:
+      "Looking for a unified hiring platform spanning a Next.js web portal and iOS/Android apps?",
     summary:
       "A full-stack platform featuring a responsive web portal and cross-platform mobile applications for iOS and Android.",
     problem:
@@ -48,6 +52,8 @@ export const projects: Project[] = [
     id: "looms-n-weaves",
     name: "LoomsNWeaves",
     category: "Shopify E-Commerce",
+    appQuestion:
+      "How do you turn a home & kitchen catalog into a high-converting mobile Shopify store?",
     summary:
       "A customized Shopify e-commerce storefront crafted for home and kitchen accessories, featuring optimized mobile shopping.",
     problem:
@@ -64,6 +70,8 @@ export const projects: Project[] = [
     id: "pattupadai",
     name: "Pattupadai",
     category: "Shopify E-Commerce",
+    appQuestion:
+      "Want a fast, filterable Shopify apparel storefront built for women's and kids' collections?",
     summary:
       "An e-commerce storefront for women's and children's clothing with tailored theme customizations and catalog organization.",
     problem:
@@ -80,6 +88,8 @@ export const projects: Project[] = [
     id: "ys-innovation",
     name: "YS Innovation",
     category: "Company Websites",
+    appQuestion:
+      "How can a business showcase enterprise products and engineering services with clarity?",
     summary:
       "A corporate company website showcasing services, innovation products, and business identity with polished presentation.",
     problem:
@@ -95,6 +105,8 @@ export const projects: Project[] = [
     id: "hyoka-and-pickpair",
     name: "Hyoka and Pickpair",
     category: "Company Websites",
+    appQuestion:
+      "Need an accessible, modern digital portfolio built for strong visual hierarchy?",
     summary:
       "Company-related websites engineered as part of the organizational digital portfolio.",
     problem:
