@@ -103,7 +103,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline underline-offset-4"
               >
                 <ExternalLink className="w-3.5 h-3.5" />
-                Live Demo / Site
+                Live Preview
               </a>
             )}
             {project.repoUrl && (

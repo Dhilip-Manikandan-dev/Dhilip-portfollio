@@ -1,6 +1,8 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
+export const PRELOADER_REVEAL_EVENT = "portfolio:preloader-reveal";
+
 let isScrollTriggerRegistered = false;
 
 /**
@@ -125,6 +127,65 @@ export function createHeroEntrance(elements: {
       { opacity: 1, scale: 1, y: 0, duration: 1, ease: "power2.out" },
       "-=0.8"
     );
+  }
+
+  return tl;
+}
+
+/**
+ * Layered slide-up curtain reveal executed when the preloader reaches 100%.
+ */
+export function createPreloaderReveal(elements: {
+  primaryCurtain?: Element | null;
+  accentCurtain?: Element | null;
+  content?: Element | null;
+  onRevealStart?: () => void;
+  onComplete?: () => void;
+}) {
+  if (typeof window === "undefined") return null;
+
+  const tl = gsap.timeline({
+    onComplete: () => {
+      elements.onComplete?.();
+    },
+  });
+
+  if (elements.content) {
+    tl.to(elements.content, {
+      y: -28,
+      opacity: 0,
+      scale: 0.96,
+      duration: 0.34,
+      ease: "power2.in",
+    });
+  }
+
+  if (elements.primaryCurtain) {
+    tl.to(
+      elements.primaryCurtain,
+      {
+        yPercent: -100,
+        duration: 0.82,
+        ease: "expo.inOut",
+      },
+      elements.content ? "-=0.08" : 0
+    );
+  }
+
+  if (elements.accentCurtain) {
+    tl.to(
+      elements.accentCurtain,
+      {
+        yPercent: -100,
+        duration: 0.82,
+        ease: "expo.inOut",
+      },
+      "<+0.08"
+    );
+  }
+
+  if (elements.onRevealStart) {
+    tl.call(elements.onRevealStart, [], elements.primaryCurtain ? "<+0.28" : 0);
   }
 
   return tl;

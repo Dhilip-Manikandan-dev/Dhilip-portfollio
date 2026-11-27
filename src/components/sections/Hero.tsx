@@ -2,7 +2,10 @@
 
 import React, { useEffect, useRef } from "react";
 import { siteConfig } from "@/config/site";
-import { createHeroEntrance } from "@/lib/animations";
+import {
+  PRELOADER_REVEAL_EVENT,
+  createHeroEntrance,
+} from "@/lib/animations";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ArrowDown, ArrowUpRight, Code, Sparkles, MapPin, Briefcase } from "lucide-react";
 
@@ -20,16 +23,43 @@ export function Hero() {
   useEffect(() => {
     if (prefersReducedMotion) return;
 
-    const anim = createHeroEntrance({
-      badge: badgeRef.current,
-      heading: headingRef.current,
-      subheading: subheadingRef.current,
-      cta: ctaRef.current,
-      highlights: highlightsRef.current,
-      portrait: portraitRef.current,
-    });
+    let anim: ReturnType<typeof createHeroEntrance> = null;
+    let hasStarted = false;
+
+    const startEntrance = () => {
+      if (hasStarted) return;
+      hasStarted = true;
+      anim = createHeroEntrance({
+        badge: badgeRef.current,
+        heading: headingRef.current,
+        subheading: subheadingRef.current,
+        cta: ctaRef.current,
+        highlights: highlightsRef.current,
+        portrait: portraitRef.current,
+      });
+    };
+
+    const win = window as Window & { __portfolioPreloaderRevealed?: boolean };
+    const shouldWaitForPreloader =
+      siteConfig.loader.delaySeconds > 0 && !win.__portfolioPreloaderRevealed;
+
+    if (!shouldWaitForPreloader) {
+      startEntrance();
+      return () => {
+        anim?.kill();
+      };
+    }
+
+    window.addEventListener(PRELOADER_REVEAL_EVENT, startEntrance, { once: true });
+
+    const fallbackTimer = window.setTimeout(
+      startEntrance,
+      siteConfig.loader.delaySeconds * 1000 + 1200
+    );
 
     return () => {
+      window.removeEventListener(PRELOADER_REVEAL_EVENT, startEntrance);
+      window.clearTimeout(fallbackTimer);
       anim?.kill();
     };
   }, [prefersReducedMotion]);
