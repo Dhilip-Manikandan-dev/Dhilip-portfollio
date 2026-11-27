@@ -73,14 +73,13 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: "platforms",
-    title: "E-Commerce & CMS Platforms",
-    description: "Customizing store themes, liquid architectures, and extensible CMS solutions.",
+    title: "Shopify Apps Developement",
+    description: "Customizing store themes, Liquid architectures, and bespoke storefront app solutions.",
     iconName: "ShoppingBag",
     skills: [
       { name: "Shopify Themes", highlight: true },
       { name: "Shopify App Development", highlight: true },
       { name: "Liquid Templating" },
-      { name: "WordPress & Plugins", highlight: true },
     ],
   },
   {

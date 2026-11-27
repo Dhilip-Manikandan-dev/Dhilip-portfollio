@@ -64,18 +64,6 @@ export const services: ServiceItem[] = [
     iconName: "Layers",
   },
   {
-    id: "wordpress-plugins",
-    title: "WordPress Websites & Plugins",
-    description:
-      "Custom WordPress plugins, lead-generation popups, form integrations, and custom responsive theme implementations.",
-    deliverables: [
-      "Custom lead generation and popup plugins",
-      "Form capture and notification flows",
-      "Lightweight, clean PHP & JS scripting",
-    ],
-    iconName: "Code2",
-  },
-  {
     id: "api-database",
     title: "API Integrations & Database Solutions",
     description:

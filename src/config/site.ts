@@ -27,7 +27,7 @@ export const siteConfig = {
   socials: {
     github: "https://github.com/Dhilip-Manikandan-dev",
     linkedin: "https://linkedin.com/in/dhilip-m",
-    email: "dhilip.dev@example.com", // Public display placeholder / replacement safe
+    email: "dhilipdhilp27@gmail.com", // Public display placeholder / replacement safe
   },
   seo: {
     title: "Dhilip M — Full Stack, React Native & Shopify App Developer",

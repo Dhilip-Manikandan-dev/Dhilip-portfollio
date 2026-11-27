@@ -2,16 +2,20 @@ import { describe, it, expect } from "vitest";
 import { projects } from "@/data/projects";
 
 describe("Verified Projects Data Integrity", () => {
-  it("contains exactly the 7 verified projects specified", () => {
-    expect(projects.length).toBe(7);
+  it("contains exactly the 6 verified projects specified", () => {
+    expect(projects.length).toBe(6);
   });
 
-  it("does not include any unauthorized project such as Smart Offer Rules", () => {
+  it("does not include any unauthorized or WordPress plugin projects", () => {
     const projectNames = projects.map((p) => p.name.toLowerCase());
     const projectIds = projects.map((p) => p.id.toLowerCase());
+    const projectTechs = projects.flatMap((p) => p.technologies.map((t) => t.toLowerCase()));
 
     expect(projectNames.some((name) => name.includes("smart offer rules"))).toBe(false);
     expect(projectIds.some((id) => id.includes("smart-offer"))).toBe(false);
+    expect(projectIds.some((id) => id.includes("ys-leadgen"))).toBe(false);
+    expect(projectNames.some((name) => name.includes("wordpress"))).toBe(false);
+    expect(projectTechs.some((tech) => tech.includes("wordpress"))).toBe(false);
   });
 
   it("ensures every project has a name, category, summary, technologies, contribution, and image", () => {
@@ -32,7 +36,6 @@ describe("Verified Projects Data Integrity", () => {
     expect(ids).toContain("hirez");
     expect(ids).toContain("looms-n-weaves");
     expect(ids).toContain("pattupadai");
-    expect(ids).toContain("ys-leadgen");
     expect(ids).toContain("ys-innovation");
     expect(ids).toContain("hyoka-and-pickpair");
   });

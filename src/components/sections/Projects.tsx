@@ -11,7 +11,6 @@ const categories: ProjectCategory[] = [
   "Full-Stack Web",
   "Mobile & Cross-Platform",
   "Shopify E-Commerce",
-  "WordPress & Plugins",
   "Company Websites",
 ];
 
@@ -34,7 +33,7 @@ export function Projects() {
           badge="Featured Work"
           title="Verified Projects &"
           titleAccent="Engineering Solutions"
-          description="A showcase of real production work encompassing full-stack web applications, mobile platforms, Shopify stores, and custom WordPress plugins."
+          description="A showcase of real production work encompassing full-stack web applications, mobile platforms, Shopify stores, and company websites."
         />
 
         {/* Category Filter Buttons */}

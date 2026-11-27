@@ -6,7 +6,6 @@ import {
   Smartphone,
   ShoppingBag,
   Layers,
-  Code2,
   Database,
   CheckCircle2,
   LucideIcon,
@@ -17,7 +16,6 @@ const serviceIcons: Record<string, LucideIcon> = {
   Smartphone,
   ShoppingBag,
   Layers,
-  Code2,
   Database,
 };
 

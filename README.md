@@ -39,7 +39,6 @@ This portfolio website highlights Dhilip M's 1.5 years of professional engineeri
 - **Cross-Platform Mobile Apps**: React Native with TypeScript.
 - **Shopify E-Commerce**: Storefront theme customizations (Liquid) & custom Shopify app development.
 - **Backend & Cloud Infrastructure**: Node.js, Next.js Route Handlers, PostgreSQL, AWS (Amplify, Aurora RDS), Prisma, and MongoDB.
-- **WordPress Ecosystem**: Custom lead-generation plugins and business websites.
 
 ---
 
@@ -178,7 +177,6 @@ portfollio/
 │   │       ├── hirez.svg
 │   │       ├── looms-n-weaves.svg
 │   │       ├── pattupadai.svg
-│   │       ├── ys-leadgen.svg
 │   │       ├── ys-innovation.svg
 │   │       └── hyoka-pickpair.svg
 │   ├── favicon.ico
@@ -224,7 +222,7 @@ portfollio/
 │   │   └── site.ts                  # Public portfolio meta & details
 │   ├── data/
 │   │   ├── experience.ts            # Career data & placeholders
-│   │   ├── projects.ts              # 7 verified projects
+│   │   ├── projects.ts              # 6 verified projects
 │   │   ├── services.ts              # Engineering offerings
 │   │   └── skills.ts                # Categorized skill badges
 │   ├── hooks/
@@ -243,7 +241,7 @@ portfollio/
 │   │   └── ThemeToggle.test.tsx     # Theme toggle component test
 │   ├── unit/
 │   │   ├── email.test.ts            # HTML escaping & template test
-│   │   ├── projects.test.ts         # 7-project verification test
+│   │   ├── projects.test.ts         # 6-project verification test
 │   │   └── validation.test.ts       # Zod schema validation test
 │   └── setup.ts                     # Jest-DOM & matchMedia setup
 ├── .env.example
@@ -270,15 +268,14 @@ All design tokens are centralized in:
 
 ## Verified Project Showcase
 
-The portfolio strictly includes only the **7 verified projects**:
+The portfolio strictly includes only the **6 verified projects**:
 
 1. **Sri Kaliyammal** (Full-Stack Web) — Next.js, PostgreSQL, AWS Amplify, Amazon Aurora RDS.
 2. **HireZ** (Mobile & Cross-Platform) — Next.js web portal + React Native cross-platform mobile apps.
 3. **LoomsNWeaves** (Shopify E-Commerce) — Shopify Liquid customization for home & kitchen decor.
 4. **Pattupadai** (Shopify E-Commerce) — E-commerce storefront for women's and children's clothing.
-5. **YS LeadGen / YS Plugin** (WordPress & Plugins) — Popup and lead generation plugin for WordPress.
-6. **YS Innovation** (Company Websites) — Corporate website presenting products and services.
-7. **Hyoka and Pickpair** (Company Websites) — Organizational portfolio web experiences.
+5. **YS Innovation** (Company Websites) — Corporate website presenting products and services.
+6. **Hyoka and Pickpair** (Company Websites) — Organizational portfolio web experiences.
 
 *No unauthorized projects (e.g. Smart Offer Rules) are included.*
 
@@ -347,7 +344,7 @@ npm test
 
 ### Tests Covered:
 - `tests/unit/validation.test.ts`: Zod contact schema field constraints, lengths, and email formats.
-- `tests/unit/projects.test.ts`: Enforces exactly 7 verified projects and verifies no unauthorized projects are present.
+- `tests/unit/projects.test.ts`: Enforces exactly 6 verified projects and verifies no unauthorized projects are present.
 - `tests/unit/email.test.ts`: Verifies HTML escaping, XSS prevention, and template rendering.
 - `tests/component/ThemeToggle.test.tsx`: Validates theme toggle rendering and user interaction.
 

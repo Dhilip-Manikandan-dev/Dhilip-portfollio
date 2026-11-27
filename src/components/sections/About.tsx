@@ -2,7 +2,6 @@ import React from "react";
 import { siteConfig } from "@/config/site";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import {
-  Code2,
   Smartphone,
   ShoppingBag,
   Globe,
@@ -29,12 +28,6 @@ export function About() {
       title: "Shopify E-Commerce",
       description:
         "Customizing Shopify themes using Liquid, structuring product architectures, and building bespoke apps to drive conversions and sales.",
-    },
-    {
-      icon: Code2,
-      title: "WordPress & Plugins",
-      description:
-        "Engineering modular WordPress plugins, interactive popup tools, lead-generation forms, and clean customized themes.",
     },
     {
       icon: Database,

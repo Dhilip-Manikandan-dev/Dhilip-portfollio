@@ -3,13 +3,12 @@ import { Project } from "@/types/project";
 /**
  * Verified Portfolio Projects for Dhilip M
  * Strictly adheres to verified projects list:
- * 1. YS LeadGen / YS Plugin
- * 2. YS Innovation
- * 3. Hyoka and Pickpair
- * 4. LoomsNWeaves
- * 5. Pattupadai
- * 6. Sri Kaliyammal
- * 7. HireZ
+ * 1. YS Innovation
+ * 2. Hyoka and Pickpair
+ * 3. LoomsNWeaves
+ * 4. Pattupadai
+ * 5. Sri Kaliyammal
+ * 6. HireZ
  */
 
 export const projects: Project[] = [
@@ -76,21 +75,6 @@ export const projects: Project[] = [
     image: "/images/projects/pattupadai.svg",
     liveUrl: "https://pattupadai.com", // Verified brand domain
     featured: true,
-  },
-  {
-    id: "ys-leadgen",
-    name: "YS LeadGen / YS Plugin",
-    category: "WordPress & Plugins",
-    summary:
-      "A dedicated popup and form generator plugin for WordPress websites designed to streamline lead capture and conversions.",
-    problem:
-      "Enabling non-technical website owners to configure customizable modal forms and capture user inquiries effortlessly.",
-    technologies: ["WordPress API", "PHP", "JavaScript", "CSS3", "Plugin Architecture"],
-    contribution:
-      "Developed interactive popup triggers, form rendering mechanics, and administrative configuration options.",
-    targetAudience: "WordPress website owners and digital marketing practitioners",
-    image: "/images/projects/ys-leadgen.svg",
-    featured: false,
   },
   {
     id: "ys-innovation",

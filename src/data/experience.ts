@@ -29,15 +29,14 @@ export const experiences: ExperienceItem[] = [
     highlights: [
       "Engineered full-stack web applications with Next.js and TypeScript, integrating PostgreSQL and AWS cloud infrastructure.",
       "Built cross-platform mobile interfaces using React Native for unified iOS and Android experiences.",
-      "Customized Shopify themes (Liquid) and configured plugins to optimize client e-commerce stores.",
-      "Maintained modular WordPress plugins and responsive company websites with clean code standards.",
+      "Customized Shopify themes (Liquid) and configured apps to optimize client e-commerce stores.",
+      "Developed and maintained responsive company websites and product showcases with clean code standards.",
     ],
     technologies: [
       "Next.js",
       "React Native",
       "TypeScript",
       "Shopify Liquid",
-      "WordPress",
       "PostgreSQL",
       "AWS",
     ],

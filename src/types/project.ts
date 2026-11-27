@@ -7,7 +7,6 @@ export type ProjectCategory =
   | "Full-Stack Web"
   | "Mobile & Cross-Platform"
   | "Shopify E-Commerce"
-  | "WordPress & Plugins"
   | "Company Websites";
 
 export interface Project {
